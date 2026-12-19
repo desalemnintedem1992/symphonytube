@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B8DFF"/><stop offset=".45" stop-color="#2447C9"/><stop offset="1" stop-color="#0E1B5C"/></linearGradient>
+  <radialGradient id="glow" cx=".28" cy=".18" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="120" y1="80" x2="400" y2="330"><stop offset="0" stop-color="#FDE047"/><stop offset=".5" stop-color="#F59E0B"/><stop offset="1" stop-color="#CA8A04"/></linearGradient>
+  <linearGradient id="goldv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDE047"/><stop offset=".55" stop-color="#F59E0B"/><stop offset="1" stop-color="#CA8A04"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="116" fill="url(#bg)"/><rect width="512" height="512" rx="116" fill="url(#glow)"/>
+<line x1="155.3" y1="268.9" x2="124.8" y2="254.0" stroke="url(#gold)" stroke-width="40" stroke-linecap="round"/><line x1="196.6" y1="223.0" x2="159.6" y2="163.7" stroke="url(#gold)" stroke-width="40" stroke-linecap="round"/><line x1="256.0" y1="206.0" x2="256.0" y2="102.0" stroke="url(#gold)" stroke-width="40" stroke-linecap="round"/><line x1="315.4" y1="223.0" x2="352.4" y2="163.7" stroke="url(#gold)" stroke-width="40" stroke-linecap="round"/><line x1="356.7" y1="268.9" x2="387.2" y2="254.0" stroke="url(#gold)" stroke-width="40" stroke-linecap="round"/><path d="M206 252 L206 392 L322 322 Z" fill="#fff" stroke="#fff" stroke-width="34" stroke-linejoin="round"/></svg>
